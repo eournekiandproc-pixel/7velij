@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ամփոփիչ աշխատանք</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-icon">💻</div>
+    <h1>Ամփոփիչ աշխատանք</h1>
+    <p>7-րդ դասարան | ԹԳՀԳ </p>
+    <div class="hero-line"></div>
+</header>
+
+<main class="container">
+
+    <section class="student-panel">
+        <h2>👩‍🎓 Մասնակցի տվյալներ</h2>
+        <label for="studentName">Անուն, ազգանուն</label>
+          <label for="studentName">Դասարան</label>
+            <label for="studentName">Ամսաթիվ</label>
+        <input type="text" id="studentName" placeholder="Մուտքագրիր անունդ">
+        <input type="text" id="studentName" placeholder="Դասարանդ">
+        <input type="text" id="studentName" placeholder="Ամսաթիվ">
+        <div class="timer-area">
+            <span>⏱ Մնացած ժամանակը</span>
+            <strong id="timer">45:00</strong>
+        </div>
+        <div class="progress-info">
+            <span>Առաջընթաց</span>
+            <span id="progressText">0 / 10</span>
+        </div>
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+    </section>
+
+    <section class="instructions">
+        <h3>📌 Աշխատանքի կանոնները</h3>
+        <ul>
+            <li>Աշխատիր ինքնուրույն։</li>
+            <li>Ուշադիր կարդա յուրաքանչյուր առաջադրանք։</li>
+            <li>Յուրաքանչյուր ճիշտ պատասխան գնահատվում է 1 միավոր։</li>
+            <li>Ընդհանուր՝ 10 միավոր։</li>
+            <li>Աշխատանքն ավարտելուց հետո սեղմիր «Ավարտել և գնահատվել» կոճակը։</li>
+        </ul>
+    </section>
+
+    <section class="mission">
+        <div class="mission-title">
+            <span>01</span>
+            <div>
+                <h2>📝 Տեքստային փաստաթուղթ</h2>
+                <p>Վերնագրեր, Styles և ավտոմատ բովանդակություն</p>
+            </div>
+        </div>
+
+        <div class="question" data-question="0">
+            <p><b>1.</b> Word-ում ո՞ր գործիքն է օգտագործվում փաստաթղթի վերնագրերի միասնական ձևավորման համար։</p>
+            <label><input type="radio" name="q0" value="0"> Font Color</label>
+            <label><input type="radio" name="q0" value="1"> Styles</label>
+            <label><input type="radio" name="q0" value="0"> Page Color</label>
+        </div>
+
+        <div class="question" data-question="1">
+            <p><b>2.</b> Ինչպե՞ս կարելի է Word-ում ստեղծել ավտոմատ բովանդակություն (TOC)։</p>
+            <label><input type="radio" name="q1" value="0"> Պարզապես գրել էջերի համարները</label>
+            <label><input type="radio" name="q1" value="1"> Վերնագրերին կիրառել Heading ոճեր և ընտրել Table of Contents</label>
+            <label><input type="radio" name="q1" value="0"> Փոխել էջի գույնը</label>
+        </div>
+
+        <div class="mission-title">
+            <span>02</span>
+            <div>
+                <h2>🎬 Սահիկաշարեր</h2>
+                <p>Անցումներ, անիմացիաներ և ժամանակավորում</p>
+            </div>
+        </div>
+
+        <div class="question" data-question="2">
+            <p><b>3.</b> PowerPoint-ում ո՞ր գործիքն է պատասխանատու սահիկների միջև անցումների համար։</p>
+            <label><input type="radio" name="q2" value="0"> Animations</label>
+            <label><input type="radio" name="q2" value="1"> Transitions</label>
+            <label><input type="radio" name="q2" value="0"> Design</label>
+        </div>
+
+        <div class="question" data-question="3">
+            <p><b>4.</b> Ի՞նչ է անհրաժեշտ սահմանել, որպեսզի սահիկաշարն աշխատի ավտոմատ։</p>
+            <label><input type="radio" name="q3" value="1"> Սահիկների անցման ժամանակը և անհրաժեշտ կարգավորումները</label>
+            <label><input type="radio" name="q3" value="0"> Միայն տառատեսակը</label>
+            <label><input type="radio" name="q3" value="0"> Միայն ֆոնի գույնը</label>
+        </div>
+
+        <div class="mission-title">
+            <span>03</span>
+            <div>
+                <h2>📊 Էլեկտրոնային աղյուսակներ</h2>
+                <p>IF, AND, OR տրամաբանական ֆունկցիաներ</p>
+            </div>
+        </div>
+
+        <div class="question" data-question="4">
+            <p><b>5.</b> Ի՞նչ է կատարում IF ֆունկցիան։</p>
+            <label><input type="radio" name="q4" value="0"> Միայն գումարում է թվերը</label>
+            <label><input type="radio" name="q4" value="1"> Ստուգում է պայմանը և վերադարձնում համապատասխան արդյունք</label>
+            <label><input type="radio" name="q4" value="0"> Նկար է տեղադրում</label>
+        </div>
+
+        <div class="question" data-question="5">
+            <p><b>6.</b> Ե՞րբ է AND ֆունկցիան վերադարձնում TRUE։</p>
+            <label><input type="radio" name="q5" value="0"> Երբ պայմաններից գոնե մեկը ճիշտ է</label>
+            <label><input type="radio" name="q5" value="1"> Երբ բոլոր պայմանները ճիշտ են</label>
+            <label><input type="radio" name="q5" value="0"> Երբ բոլոր պայմանները սխալ են</label>
+        </div>
+
+        <div class="question" data-question="6">
+            <p><b>7.</b> Ե՞րբ է OR ֆունկցիան վերադարձնում TRUE։</p>
+            <label><input type="radio" name="q6" value="1"> Երբ առնվազն մեկ պայման ճիշտ է</label>
+            <label><input type="radio" name="q6" value="0"> Միայն երբ բոլոր պայմանները ճիշտ են</label>
+            <label><input type="radio" name="q6" value="0"> Միայն երբ բոլոր պայմանները սխալ են</label>
+        </div>
+
+        <div class="mission-title">
+            <span>04</span>
+            <div>
+                <h2>⚡ Ավտոլրացում</h2>
+                <p>AutoFill և բանաձևերի կիրառում</p>
+            </div>
+        </div>
+
+        <div class="question" data-question="7">
+            <p><b>8.</b> Ի՞նչ նպատակով է օգտագործվում AutoFill գործիքը։</p>
+            <label><input type="radio" name="q7" value="0"> Ֆայլը ջնջելու</label>
+            <label><input type="radio" name="q7" value="1"> Տվյալների հաջորդականությունը կամ բանաձևերը ավտոմատ լրացնելու</label>
+            <label><input type="radio" name="q7" value="0"> Համակարգիչն անջատելու</label>
+        </div>
+
+        <div class="question" data-question="8">
+            <p><b>9.</b> A2 բջիջում կա 5, իսկ B2 բջիջում՝ 200։ Ո՞ր բանաձևով կստանաս դրանց արտադրյալը։</p>
+            <label><input type="radio" name="q8" value="1"> =A2*B2</label>
+            <label><input type="radio" name="q8" value="0"> =A2+B2</label>
+            <label><input type="radio" name="q8" value="0"> =A2-B2</label>
+        </div>
+
+        <div class="mission-title">
+            <span>05</span>
+            <div>
+                <h2>🌐 Բազմամեդիա նախագծեր և ֆայլեր</h2>
+                <p>Տարբեր գործիքների համադրում և աշխատանքների պահպանում</p>
+            </div>
+        </div>
+
+        <div class="question" data-question="9">
+            <p><b>10.</b> Ո՞ր տարբերակն է ճիշտ ներկայացնում բազմամեդիա նախագիծը և դրա կազմակերպումը։</p>
+            <label><input type="radio" name="q9" value="0"> Միայն տեքստի օգտագործում՝ առանց պահպանման</label>
+            <label><input type="radio" name="q9" value="1"> Տեքստի, աղյուսակի և սահիկաշարի համադրում, աշխատանքների պահպանում համապատասխան թղթապանակում</label>
+            <label><input type="radio" name="q9" value="0"> Միայն նկարների տեղադրում</label>
+        </div>
+    </section>
+
+    <section class="practical">
+        <h2>🛠 Գործնական առաջադրանքներ</h2>
+        <p>Կատարիր առաջադրանքները վիրտուալ միջավայրում։ Յուրաքանչյուր ճիշտ գործողություն ցույց կտա, որ տիրապետում ես տվյալ հմտությանը։</p>
+
+        <div class="practical-card">
+            <h3>1. Վերնագրերի ձևավորում</h3>
+            <p>Ընտրիր փաստաթղթի վերնագրի ոճը։</p>
+            <select id="styleChoice">
+                <option value="">Ընտրիր ոճը</option>
+                <option value="Normal">Normal</option>
+                <option value="Heading 1">Heading 1</option>
+                <option value="Title">Title</option>
+            </select>
+            <button onclick="checkPractical(0)">Ստուգել</button>
+            <p id="p0" class="feedback"></p>
+        </div>
+
+        <div class="practical-card">
+            <h3>2. Ավտոմատ սահիկաշար</h3>
+            <p>Ընտրիր սահիկի ավտոմատ անցման ժամանակը։</p>
+            <select id="slideChoice">
+                <option value="">Ընտրիր</option>
+                <option value="click">Միայն մկնիկի սեղմումով</option>
+                <option value="time">Նշված ժամանակից հետո</option>
+                <option value="none">Առանց անցման</option>
+            </select>
+            <button onclick="checkPractical(1)">Ստուգել</button>
+            <p id="p1" class="feedback"></p>
+        </div>
+
+        <div class="practical-card">
+            <h3>3. IF ֆունկցիայի կիրառություն</h3>
+            <p>Եթե գնահատականը 8 է, ապա ի՞նչ արդյունք կտա բանաձևը՝</p>
+            <code>=IF(A1>=8,"Գերազանց","Կրկնել")</code>
+            <select id="ifChoice">
+                <option value="">Ընտրիր արդյունքը</option>
+                <option value="good">Գերազանց</option>
+                <option value="bad">Կրկնել</option>
+            </select>
+            <button onclick="checkPractical(2)">Ստուգել</button>
+            <p id="p2" class="feedback"></p>
+        </div>
+
+        <div class="practical-card">
+            <h3>4. AutoFill</h3>
+            <p>Եթե բջիջներում գրված է 5 և 9, ապա հաջորդ երկու թվերը լրացրու՝ ըստ օրինաչափության։</p>
+            <div class="number-row">
+                <span>5</span><span>9</span>
+                <input type="number" id="fill1" placeholder="?">
+                <input type="number" id="fill2" placeholder="?">
+            </div>
+            <button onclick="checkPractical(3)">Ստուգել</button>
+            <p id="p3" class="feedback"></p>
+        </div>
+
+        <div class="practical-card">
+            <h3>5. Ֆայլերի կառավարում</h3>
+            <p>Ընտրիր ճիշտ գործողությունների հաջորդականությունը։</p>
+            <select id="fileChoice">
+                <option value="">Ընտրիր</option>
+                <option value="wrong">Ստեղծել ֆայլ, ջնջել թղթապանակը, պահպանել</option>
+                <option value="right">Ստեղծել թղթապանակ, պահպանել ֆայլերը, ստուգել պարունակությունը</option>
+                <option value="wrong2">Անվանել ֆայլերը պատահական</option>
+            </select>
+            <button onclick="checkPractical(4)">Ստուգել</button>
+            <p id="p4" class="feedback"></p>
+        </div>
+    </section>
+
+    <section class="submit-area">
+        <h2>🏁 Ավարտիր աշխատանքը</h2>
+        <p>Համոզվիր, որ պատասխանել ես բոլոր 10 հարցերին։</p>
+        <button class="finish-button" onclick="finishTest()">Ավարտել և գնահատվել</button>
+    </section>
+
+    <section id="result" class="result hidden">
+        <div class="trophy">🏆</div>
+        <h2>ԱՇԽԱՏԱՆՔՆ ԱՎԱՐՏՎԱԾ Է</h2>
+        <p id="resultName"></p>
+        <div class="score-circle">
+            <strong id="score">0</strong>
+            <span>/ 10 միավոր</span>
+        </div>
+        <h3 id="gradeText"></h3>
+        <p id="resultMessage"></p>
+        <div id="answersReview"></div>
+        <button onclick="window.print()" class="print-button">🖨 Տպել արդյունքը</button>
+        <button onclick="location.reload()" class="restart-button">Կրկին սկսել</button>
+    </section>
+
+</main>
+
+<footer>
+    <p>ԹԳՀԳ | 7-րդ դասարան </p>
+    <p>Սովորի՛ր, փորձի՛ր, ստեղծի՛ր։</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

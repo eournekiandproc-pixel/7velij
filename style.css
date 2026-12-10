@@ -1,0 +1,422 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2ff;
+    color: #202b46;
+    line-height: 1.6;
+}
+
+.hero {
+    background: linear-gradient(130deg, #172554, #3730a3, #6d28d9);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.hero-icon {
+    font-size: 55px;
+}
+
+.hero h1 {
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.hero p {
+    font-size: 17px;
+}
+
+.hero-line {
+    height: 4px;
+    width: 100px;
+    background: #fbbf24;
+    margin: 18px auto;
+    border-radius: 10px;
+}
+
+.subtitle {
+    color: #ddd6fe;
+}
+
+.container {
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 0 18px;
+}
+
+.student-panel,
+.instructions,
+.mission,
+.practical,
+.submit-area,
+.result {
+    background: white;
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 20px rgba(30, 41, 90, 0.08);
+}
+
+.student-panel h2,
+.instructions h3 {
+    margin-bottom: 15px;
+}
+
+.student-panel label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+#studentName {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid #c7d2fe;
+    border-radius: 9px;
+    font-size: 16px;
+}
+
+.timer-area {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+    padding: 14px;
+    background: #f5f3ff;
+    border-radius: 10px;
+}
+
+#timer {
+    color: #dc2626;
+    font-size: 22px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+}
+
+.progress-bar {
+    height: 12px;
+    background: #e0e7ff;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 8px;
+}
+
+#progress {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #4f46e5, #a855f7);
+    transition: width 0.4s;
+}
+
+.instructions {
+    background: #eff6ff;
+    border-left: 5px solid #3b82f6;
+}
+
+.instructions ul {
+    padding-left: 22px;
+}
+
+.mission {
+    padding: 25px;
+}
+
+.mission-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 2px solid #e0e7ff;
+    padding: 15px 0;
+    margin-bottom: 15px;
+}
+
+.mission-title > span {
+    background: #4f46e5;
+    color: white;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.mission-title h2 {
+    font-size: 19px;
+    color: #312e81;
+}
+
+.mission-title p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.question {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 17px;
+    margin: 15px 0;
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+.question:hover {
+    border-color: #818cf8;
+    background: #f5f3ff;
+}
+
+.question p {
+    margin-bottom: 12px;
+}
+
+.question label {
+    display: block;
+    padding: 8px;
+    margin: 5px 0;
+    cursor: pointer;
+    border-radius: 7px;
+}
+
+.question label:hover {
+    background: #e0e7ff;
+}
+
+.question input {
+    margin-right: 9px;
+    accent-color: #4f46e5;
+}
+
+.practical h2 {
+    color: #312e81;
+    margin-bottom: 8px;
+}
+
+.practical-card {
+    background: #f8fafc;
+    border: 1px solid #dbeafe;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: 18px;
+}
+
+.practical-card h3 {
+    color: #4338ca;
+    margin-bottom: 8px;
+}
+
+.practical-card select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #a5b4fc;
+    border-radius: 8px;
+    margin: 12px 0;
+    font-size: 15px;
+    background: white;
+}
+
+.practical-card button,
+.print-button,
+.restart-button {
+    background: #4f46e5;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+.practical-card button:hover,
+.print-button:hover,
+.restart-button:hover {
+    background: #312e81;
+}
+
+.feedback {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.number-row {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.number-row span,
+.number-row input {
+    width: 65px;
+    height: 45px;
+    text-align: center;
+    border: 2px solid #c7d2fe;
+    border-radius: 8px;
+    padding: 5px;
+    font-size: 18px;
+}
+
+.number-row span {
+    background: #e0e7ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+code {
+    display: block;
+    background: #e0e7ff;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    color: #312e81;
+}
+
+.submit-area {
+    text-align: center;
+    background: linear-gradient(135deg, #312e81, #6d28d9);
+    color: white;
+}
+
+.finish-button {
+    background: #fbbf24;
+    color: #1e1b4b;
+    border: none;
+    padding: 16px 35px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 17px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.finish-button:hover {
+    background: #fde68a;
+    transform: scale(1.03);
+}
+
+.result {
+    text-align: center;
+    border: 3px solid #a78bfa;
+}
+
+.hidden {
+    display: none;
+}
+
+.trophy {
+    font-size: 65px;
+}
+
+.score-circle {
+    width: 155px;
+    height: 155px;
+    border-radius: 50%;
+    border: 8px solid #a78bfa;
+    background: #f5f3ff;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.score-circle strong {
+    font-size: 45px;
+    color: #4338ca;
+}
+
+.score-circle span {
+    font-size: 13px;
+}
+
+#gradeText {
+    color: #4338ca;
+    margin: 15px;
+    font-size: 23px;
+}
+
+#answersReview {
+    text-align: left;
+    margin-top: 25px;
+}
+
+.review-item {
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    background: #f8fafc;
+}
+
+.correct {
+    color: #15803d;
+}
+
+.incorrect {
+    color: #dc2626;
+}
+
+.print-button {
+    background: #0f766e;
+    margin: 15px 5px;
+}
+
+.restart-button {
+    background: #64748b;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #172554;
+    color: white;
+    margin-top: 35px;
+}
+
+@media(max-width: 600px) {
+    .hero h1 {
+        font-size: 22px;
+    }
+
+    .mission-title h2 {
+        font-size: 16px;
+    }
+
+    .student-panel,
+    .mission,
+    .practical,
+    .instructions {
+        padding: 16px;
+    }
+
+    .number-row {
+        flex-wrap: wrap;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+    }
+
+    .hero, footer, .student-panel, .instructions,
+    .mission, .practical, .submit-area,
+    .print-button, .restart-button {
+        display: none !important;
+    }
+
+    .result {
+        display: block !important;
+        box-shadow: none;
+        border: none;
+    }
+}
